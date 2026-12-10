@@ -1,0 +1,81 @@
+parser,split,comparison,metric,sequential_minus_baseline,low_95,high_95
+strict,original,Accept,accuracy_pp,26.0,18.0,35.0
+strict,original,Accept,tokens,720.56,637.019,799.47175
+strict,original,SC-3,accuracy_pp,6.0,1.0,12.0
+strict,original,SC-3,tokens,204.26,120.56925,283.40725
+strict,original,SC-5,accuracy_pp,-2.0,-5.0,0.0
+strict,original,SC-5,tokens,-306.88,-400.494,-217.12174999999996
+strict,original,Agreement stop,accuracy_pp,-2.0,-5.0,0.0
+strict,original,Agreement stop,tokens,-284.76,-372.58849999999995,-196.43975
+strict,original,One-shot ridge (SC only),accuracy_pp,2.0,0.0,5.0
+strict,original,One-shot ridge (SC only),tokens,59.79,-12.646499999999998,136.55800000000005
+strict,symbolic,Accept,accuracy_pp,23.33333333333334,17.66666666666667,29.333333333333336
+strict,symbolic,Accept,tokens,750.8066666666667,692.0445833333333,808.7370833333335
+strict,symbolic,SC-3,accuracy_pp,7.000000000000001,4.0,10.333333333333336
+strict,symbolic,SC-3,tokens,225.16333333333333,166.50225000000003,280.61083333333335
+strict,symbolic,SC-5,accuracy_pp,-0.33333333333333337,-1.666666666666667,1.3333333333333335
+strict,symbolic,SC-5,tokens,-304.09666666666664,-368.22041666666667,-239.31308333333337
+strict,symbolic,Agreement stop,accuracy_pp,-0.33333333333333337,-1.666666666666667,1.0
+strict,symbolic,Agreement stop,tokens,-280.7033333333333,-343.5335833333333,-219.53874999999996
+strict,symbolic,One-shot ridge (SC only),accuracy_pp,1.3333333333333335,0.33333333333333337,2.666666666666667
+strict,symbolic,One-shot ridge (SC only),tokens,120.43666666666667,60.70916666666666,180.08741666666668
+strict,matched_main,Accept,accuracy_pp,32.5,21.25,45.0
+strict,matched_main,Accept,tokens,671.6375,572.1059375,769.8684375
+strict,matched_main,SC-3,accuracy_pp,11.25,5.0,17.5
+strict,matched_main,SC-3,tokens,148.5625,26.887812500000003,255.34718750000005
+strict,matched_main,SC-5,accuracy_pp,1.25,0.0,3.75
+strict,matched_main,SC-5,tokens,-359.8,-489.489375,-243.72374999999997
+strict,matched_main,Agreement stop,accuracy_pp,1.25,0.0,3.75
+strict,matched_main,Agreement stop,tokens,-341.5375,-471.41375,-223.7721875
+strict,matched_main,One-shot ridge (SC only),accuracy_pp,2.5,0.0,6.25
+strict,matched_main,One-shot ridge (SC only),tokens,100.5875,16.755312500000002,186.77312500000002
+strict,p1,Accept,accuracy_pp,12.5,6.218750000000011,20.0
+strict,p1,Accept,tokens,692.525,562.7478125,821.003125
+strict,p1,SC-3,accuracy_pp,5.0,1.25,10.0
+strict,p1,SC-3,tokens,106.675,-38.99374999999999,249.33031250000002
+strict,p1,SC-5,accuracy_pp,0.0,0.0,0.0
+strict,p1,SC-5,tokens,-485.0125,-645.088125,-330.3125
+strict,p1,Agreement stop,accuracy_pp,0.0,0.0,0.0
+strict,p1,Agreement stop,tokens,-485.0125,-649.2496874999999,-333.26781249999993
+strict,p1,One-shot ridge (SC only),accuracy_pp,3.75,0.0,8.75
+strict,p1,One-shot ridge (SC only),tokens,260.0625,158.47750000000002,370.3909375
+fallback,original,Accept,accuracy_pp,26.0,17.0,35.0
+fallback,original,Accept,tokens,726.26,648.1374999999999,804.08175
+fallback,original,SC-3,accuracy_pp,7.0,2.0,13.0
+fallback,original,SC-3,tokens,209.96,126.00850000000001,288.47200000000004
+fallback,original,SC-5,accuracy_pp,-2.0,-5.0,0.0
+fallback,original,SC-5,tokens,-301.18,-392.4105,-216.26850000000002
+fallback,original,Agreement stop,accuracy_pp,-2.0,-5.0,0.0
+fallback,original,Agreement stop,tokens,-279.06,-372.073,-193.7875
+fallback,original,One-shot ridge (SC only),accuracy_pp,0.0,0.0,0.0
+fallback,original,One-shot ridge (SC only),tokens,73.72,5.569500000000001,145.702
+fallback,symbolic,Accept,accuracy_pp,23.33333333333334,17.666666666666668,29.333333333333336
+fallback,symbolic,Accept,tokens,714.7466666666667,652.8975,776.3213333333334
+fallback,symbolic,SC-3,accuracy_pp,6.666666666666668,3.666666666666667,9.666666666666668
+fallback,symbolic,SC-3,tokens,189.1033333333333,123.41774999999998,249.25858333333332
+fallback,symbolic,SC-5,accuracy_pp,-0.33333333333333337,-1.666666666666667,1.0
+fallback,symbolic,SC-5,tokens,-340.1566666666666,-414.1303333333333,-269.01016666666663
+fallback,symbolic,Agreement stop,accuracy_pp,-0.33333333333333337,-1.666666666666667,1.0
+fallback,symbolic,Agreement stop,tokens,-316.7633333333333,-387.9580833333333,-248.8305833333333
+fallback,symbolic,One-shot ridge (SC only),accuracy_pp,1.3333333333333335,0.33333333333333337,2.666666666666667
+fallback,symbolic,One-shot ridge (SC only),tokens,111.42,57.46000000000001,169.52500000000003
+fallback,matched_main,Accept,accuracy_pp,32.5,21.25,43.75
+fallback,matched_main,Accept,tokens,633.2375,524.8971875,737.6393750000001
+fallback,matched_main,SC-3,accuracy_pp,10.0,3.75,16.25
+fallback,matched_main,SC-3,tokens,110.1625,-14.317812499999995,226.9759375
+fallback,matched_main,SC-5,accuracy_pp,1.25,0.0,3.75
+fallback,matched_main,SC-5,tokens,-398.2,-538.5709375,-265.911875
+fallback,matched_main,Agreement stop,accuracy_pp,1.25,0.0,3.75
+fallback,matched_main,Agreement stop,tokens,-379.9375,-516.23875,-251.3978125
+fallback,matched_main,One-shot ridge (SC only),accuracy_pp,5.0,1.25,10.0
+fallback,matched_main,One-shot ridge (SC only),tokens,70.55,-25.777499999999996,159.578125
+fallback,p1,Accept,accuracy_pp,13.75,6.25,22.5
+fallback,p1,Accept,tokens,612.2375,473.71250000000003,747.3175
+fallback,p1,SC-3,accuracy_pp,5.0,1.25,10.0
+fallback,p1,SC-3,tokens,26.3875,-130.8175,177.61187500000003
+fallback,p1,SC-5,accuracy_pp,0.0,0.0,0.0
+fallback,p1,SC-5,tokens,-565.3,-744.998125,-402.7353125
+fallback,p1,Agreement stop,accuracy_pp,0.0,0.0,0.0
+fallback,p1,Agreement stop,tokens,-565.3,-745.758125,-395.78468749999996
+fallback,p1,One-shot ridge (SC only),accuracy_pp,3.75,0.0,8.75
+fallback,p1,One-shot ridge (SC only),tokens,194.5625,94.59468749999999,302.40156249999995

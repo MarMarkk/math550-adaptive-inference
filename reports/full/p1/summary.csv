@@ -1,0 +1,17 @@
+parser,policy,split,accuracy,mean_tokens,extra_compute_rate
+fallback,Accept,main,0.2625,258.6,0.0
+fallback,Accept,p1,0.1,288.2625,0.0
+fallback,Learned,main,0.5125,813.9625,0.6625
+fallback,Learned,p1,0.2,781.725,0.55
+fallback,Low confidence,main,0.575,963.5875,0.675
+fallback,Low confidence,p1,0.2125,1035.325,0.625
+fallback,SC-5,main,0.575,1290.0375,1.0
+fallback,SC-5,p1,0.2375,1465.8,1.0
+strict,Accept,main,0.2625,258.6,0.0
+strict,Accept,p1,0.1,288.2625,0.0
+strict,Learned,main,0.5625,806.3375,0.6125
+strict,Learned,p1,0.175,724.5625,0.525
+strict,Low confidence,main,0.575,963.5875,0.675
+strict,Low confidence,p1,0.2,1067.9,0.65
+strict,SC-5,main,0.575,1290.0375,1.0
+strict,SC-5,p1,0.225,1465.8,1.0

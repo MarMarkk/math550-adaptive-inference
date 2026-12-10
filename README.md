@@ -75,7 +75,11 @@ Exact match and mean tokens per question. "Learned" uses the 75 % budget.
   questions (Accept loses 16). The learned router does not spend more on the harder questions
   (its extra-compute rate changes by −9 points, CI [−25, 6]).
 
-All tables are written as CSV files, and the figures as PNG files (see [Outputs](#outputs)).
+![Accuracy versus tokens for every routing policy](reports/full/routing_accuracy_vs_tokens.png)
+
+The complete tables and figures from this run are in [`reports/full/`](reports/full), with the
+P1 tables in [`reports/full/p1/`](reports/full/p1) and the exact generation settings in
+[`generation_settings.json`](reports/full/generation_settings.json). File contents are described under [Outputs](#outputs).
 
 ## Setup
 
@@ -148,6 +152,7 @@ src/adaptive_inference/
   pipeline.py    end-to-end run
   cli.py         command line interface
 tests/           unit tests and an end-to-end synthetic regression test
+reports/full/    tables and figures from the full study
 ```
 
 The project began as a single Jupyter notebook. The package reproduces that notebook's tables

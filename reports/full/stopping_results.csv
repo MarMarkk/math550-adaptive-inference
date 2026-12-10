@@ -1,0 +1,97 @@
+parser,split,policy,budget_ratio,calibration_cap,accuracy,tokens,stop_at_1,stop_at_3,stop_at_5
+strict,original,Accept,0.0,,0.23,258.74,1.0,0.0,0.0
+strict,original,SC-3,0.0,,0.43,775.04,0.0,1.0,0.0
+strict,original,SC-5,0.0,,0.51,1286.18,0.0,0.0,1.0
+strict,original,Agreement stop,0.0,,0.51,1264.06,0.0,0.05,0.95
+strict,original,Sequential ridge,0.45,695.953,0.45,612.28,0.47,0.33,0.2
+strict,original,One-shot ridge (SC only),0.45,695.953,0.44,658.59,0.45,0.26,0.29
+strict,original,Sequential ridge,0.6,845.4639999999999,0.47,849.73,0.26,0.28,0.46
+strict,original,One-shot ridge (SC only),0.6,845.4639999999999,0.47,826.72,0.34,0.15,0.51
+strict,original,Sequential ridge,0.75,994.975,0.49,979.3,0.14,0.26,0.6
+strict,original,One-shot ridge (SC only),0.75,994.975,0.47,919.51,0.29,0.07,0.64
+strict,original,Sequential ridge,0.9,1144.486,0.49,979.3,0.14,0.26,0.6
+strict,original,One-shot ridge (SC only),0.9,1144.486,0.49,1095.37,0.15,0.0,0.85
+strict,symbolic,Accept,0.0,,0.24,263.2866666666667,1.0,0.0,0.0
+strict,symbolic,SC-3,0.0,,0.4033333333333333,788.93,0.0,1.0,0.0
+strict,symbolic,SC-5,0.0,,0.4766666666666667,1318.19,0.0,0.0,1.0
+strict,symbolic,Agreement stop,0.0,,0.4766666666666667,1294.7966666666666,0.0,0.05,0.95
+strict,symbolic,Sequential ridge,0.45,695.953,0.42333333333333334,590.0566666666666,0.52,0.31,0.17
+strict,symbolic,One-shot ridge (SC only),0.45,695.953,0.42,619.8066666666666,0.4866666666666667,0.31,0.20333333333333334
+strict,symbolic,Sequential ridge,0.6,845.4639999999999,0.4633333333333333,818.5666666666667,0.30333333333333334,0.30666666666666664,0.39
+strict,symbolic,One-shot ridge (SC only),0.6,845.4639999999999,0.44666666666666666,800.3133333333334,0.37333333333333335,0.18,0.44666666666666666
+strict,symbolic,Sequential ridge,0.75,994.975,0.47333333333333333,1014.0933333333334,0.14333333333333334,0.25333333333333335,0.6033333333333334
+strict,symbolic,One-shot ridge (SC only),0.75,994.975,0.46,893.6566666666666,0.3233333333333333,0.10666666666666667,0.57
+strict,symbolic,Sequential ridge,0.9,1144.486,0.47333333333333333,1014.0933333333334,0.14333333333333334,0.25333333333333335,0.6033333333333334
+strict,symbolic,One-shot ridge (SC only),0.9,1144.486,0.47333333333333333,1097.98,0.17,0.03666666666666667,0.7933333333333333
+strict,matched_main,Accept,0.0,,0.2625,258.6,1.0,0.0,0.0
+strict,matched_main,SC-3,0.0,,0.475,781.675,0.0,1.0,0.0
+strict,matched_main,SC-5,0.0,,0.575,1290.0375,0.0,0.0,1.0
+strict,matched_main,Agreement stop,0.0,,0.575,1271.775,0.0,0.0375,0.9625
+strict,matched_main,Sequential ridge,0.45,695.953,0.5125,578.0125,0.5375,0.2625,0.2
+strict,matched_main,One-shot ridge (SC only),0.45,695.953,0.5125,625.0375,0.5,0.25,0.25
+strict,matched_main,Sequential ridge,0.6,845.4639999999999,0.575,752.175,0.375,0.25,0.375
+strict,matched_main,One-shot ridge (SC only),0.6,845.4639999999999,0.5375,762.575,0.425,0.1125,0.4625
+strict,matched_main,Sequential ridge,0.75,994.975,0.5875,930.2375,0.2125,0.225,0.5625
+strict,matched_main,One-shot ridge (SC only),0.75,994.975,0.5625,829.65,0.375,0.075,0.55
+strict,matched_main,Sequential ridge,0.9,1144.486,0.5875,930.2375,0.2125,0.225,0.5625
+strict,matched_main,One-shot ridge (SC only),0.9,1144.486,0.5875,980.225,0.25,0.0375,0.7125
+strict,p1,Accept,0.0,,0.1,288.2625,1.0,0.0,0.0
+strict,p1,SC-3,0.0,,0.175,874.1125,0.0,1.0,0.0
+strict,p1,SC-5,0.0,,0.225,1465.8,0.0,0.0,1.0
+strict,p1,Agreement stop,0.0,,0.225,1465.8,0.0,0.0,1.0
+strict,p1,Sequential ridge,0.45,695.953,0.175,514.425,0.6875,0.2125,0.1
+strict,p1,One-shot ridge (SC only),0.45,695.953,0.1625,514.5375,0.6625,0.2625,0.075
+strict,p1,Sequential ridge,0.6,845.4639999999999,0.2,740.2,0.4625,0.2625,0.275
+strict,p1,One-shot ridge (SC only),0.6,845.4639999999999,0.1875,620.075,0.5625,0.2625,0.175
+strict,p1,Sequential ridge,0.75,994.975,0.225,980.7875,0.2625,0.225,0.5125
+strict,p1,One-shot ridge (SC only),0.75,994.975,0.1875,720.725,0.5125,0.175,0.3125
+strict,p1,Sequential ridge,0.9,1144.486,0.225,980.7875,0.2625,0.225,0.5125
+strict,p1,One-shot ridge (SC only),0.9,1144.486,0.225,1068.025,0.2875,0.0125,0.7
+fallback,original,Accept,0.0,,0.23,258.74,1.0,0.0,0.0
+fallback,original,SC-3,0.0,,0.42,775.04,0.0,1.0,0.0
+fallback,original,SC-5,0.0,,0.51,1286.18,0.0,0.0,1.0
+fallback,original,Agreement stop,0.0,,0.51,1264.06,0.0,0.05,0.95
+fallback,original,Sequential ridge,0.45,695.953,0.42,590.3,0.49,0.32,0.19
+fallback,original,One-shot ridge (SC only),0.45,695.953,0.43,711.84,0.39,0.26,0.35
+fallback,original,Sequential ridge,0.6,845.4639999999999,0.48,780.47,0.31,0.31,0.38
+fallback,original,One-shot ridge (SC only),0.6,845.4639999999999,0.45,812.99,0.31,0.22,0.47
+fallback,original,Sequential ridge,0.75,994.975,0.49,985.0,0.13,0.26,0.61
+fallback,original,One-shot ridge (SC only),0.75,994.975,0.49,911.28,0.24,0.16,0.6
+fallback,original,Sequential ridge,0.9,1144.486,0.49,985.0,0.13,0.26,0.61
+fallback,original,One-shot ridge (SC only),0.9,1144.486,0.49,911.28,0.24,0.16,0.6
+fallback,symbolic,Accept,0.0,,0.24,263.2866666666667,1.0,0.0,0.0
+fallback,symbolic,SC-3,0.0,,0.4066666666666667,788.93,0.0,1.0,0.0
+fallback,symbolic,SC-5,0.0,,0.4766666666666667,1318.19,0.0,0.0,1.0
+fallback,symbolic,Agreement stop,0.0,,0.4766666666666667,1294.7966666666666,0.0,0.05,0.95
+fallback,symbolic,Sequential ridge,0.45,695.953,0.42333333333333334,592.64,0.4866666666666667,0.36,0.15333333333333332
+fallback,symbolic,One-shot ridge (SC only),0.45,695.953,0.43333333333333335,700.64,0.38666666666666666,0.3433333333333333,0.27
+fallback,symbolic,Sequential ridge,0.6,845.4639999999999,0.45,764.1,0.32,0.35333333333333333,0.32666666666666666
+fallback,symbolic,One-shot ridge (SC only),0.6,845.4639999999999,0.43666666666666665,776.4666666666667,0.3466666666666667,0.26666666666666666,0.38666666666666666
+fallback,symbolic,Sequential ridge,0.75,994.975,0.47333333333333333,978.0333333333333,0.17,0.26,0.57
+fallback,symbolic,One-shot ridge (SC only),0.75,994.975,0.46,866.6133333333333,0.2866666666666667,0.22,0.49333333333333335
+fallback,symbolic,Sequential ridge,0.9,1144.486,0.47333333333333333,978.0333333333333,0.17,0.26,0.57
+fallback,symbolic,One-shot ridge (SC only),0.9,1144.486,0.46,866.6133333333333,0.2866666666666667,0.22,0.49333333333333335
+fallback,matched_main,Accept,0.0,,0.2625,258.6,1.0,0.0,0.0
+fallback,matched_main,SC-3,0.0,,0.4875,781.675,0.0,1.0,0.0
+fallback,matched_main,SC-5,0.0,,0.575,1290.0375,0.0,0.0,1.0
+fallback,matched_main,Agreement stop,0.0,,0.575,1271.775,0.0,0.0375,0.9625
+fallback,matched_main,Sequential ridge,0.45,695.953,0.5,582.65,0.4875,0.35,0.1625
+fallback,matched_main,One-shot ridge (SC only),0.45,695.953,0.525,675.2375,0.425,0.2875,0.2875
+fallback,matched_main,Sequential ridge,0.6,845.4639999999999,0.525,721.7375,0.3625,0.3125,0.325
+fallback,matched_main,One-shot ridge (SC only),0.6,845.4639999999999,0.525,745.4125,0.3875,0.2125,0.4
+fallback,matched_main,Sequential ridge,0.75,994.975,0.5875,891.8375,0.25,0.2125,0.5375
+fallback,matched_main,One-shot ridge (SC only),0.75,994.975,0.5375,821.2875,0.3375,0.1625,0.5
+fallback,matched_main,Sequential ridge,0.9,1144.486,0.5875,891.8375,0.25,0.2125,0.5375
+fallback,matched_main,One-shot ridge (SC only),0.9,1144.486,0.5375,821.2875,0.3375,0.1625,0.5
+fallback,p1,Accept,0.0,,0.1,288.2625,1.0,0.0,0.0
+fallback,p1,SC-3,0.0,,0.1875,874.1125,0.0,1.0,0.0
+fallback,p1,SC-5,0.0,,0.2375,1465.8,0.0,0.0,1.0
+fallback,p1,Agreement stop,0.0,,0.2375,1465.8,0.0,0.0,1.0
+fallback,p1,Sequential ridge,0.45,695.953,0.1625,442.15,0.7625,0.175,0.0625
+fallback,p1,One-shot ridge (SC only),0.45,695.953,0.1875,551.8625,0.625,0.25,0.125
+fallback,p1,Sequential ridge,0.6,845.4639999999999,0.2,622.8625,0.55,0.2625,0.1875
+fallback,p1,One-shot ridge (SC only),0.6,845.4639999999999,0.2,633.8375,0.5625,0.225,0.2125
+fallback,p1,Sequential ridge,0.75,994.975,0.2375,900.5,0.325,0.2125,0.4625
+fallback,p1,One-shot ridge (SC only),0.75,994.975,0.2,705.9375,0.5,0.2125,0.2875
+fallback,p1,Sequential ridge,0.9,1144.486,0.2375,900.5,0.325,0.2125,0.4625
+fallback,p1,One-shot ridge (SC only),0.9,1144.486,0.2,705.9375,0.5,0.2125,0.2875
