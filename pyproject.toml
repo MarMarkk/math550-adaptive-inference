@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-inference"
+version = "0.1.0"
+description = "Learn when resampling or self-feedback is worth its token cost on math word problems (GSM8K / GSM-Symbolic)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+# Real runs (pilot / full, and --replay). Install a CUDA build of torch separately, see README.
+experiment = [
+    "transformers>=4.46,<5",
+    "datasets>=3,<5",
+    "huggingface_hub",
+]
+dev = ["pytest"]
+
+[project.scripts]
+adaptive-inference = "adaptive_inference.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src/adaptive_inference/parsing.py"]
+addopts = "--doctest-modules -p no:cacheprovider"

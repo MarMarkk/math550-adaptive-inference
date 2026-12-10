@@ -1,0 +1,9 @@
+parser,split,agreement,questions,accuracy_at_3,wrong_to_correct,correct_to_wrong,extra_tokens
+strict,original,2–1,5,0.8,0.0,0.2,191.2
+strict,original,3–0,7,0.8571428571428571,0.0,0.0,210.57142857142858
+strict,symbolic,2–1,14,0.7857142857142857,0.07142857142857142,0.07142857142857142,199.0
+strict,symbolic,3–0,10,1.0,0.0,0.0,221.0
+fallback,original,2–1,5,0.8,0.0,0.2,191.2
+fallback,original,3–0,7,0.8571428571428571,0.0,0.0,210.57142857142858
+fallback,symbolic,2–1,14,0.7857142857142857,0.07142857142857142,0.07142857142857142,199.0
+fallback,symbolic,3–0,10,1.0,0.0,0.0,221.0

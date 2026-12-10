@@ -1,0 +1,17 @@
+parser,split,comparison,gap_pp,low_pp,high_pp,oracle_accuracy
+strict,original,Shuffled learned,0.0,0.0,0.0,0.75
+strict,original,Fixed mixture,16.666666666666664,-16.666666666666664,50.0,0.75
+strict,original,Low confidence,8.333333333333332,-16.666666666666664,33.33333333333333,0.75
+strict,original,SC-5,0.0,-25.0,25.0,0.75
+strict,symbolic,Shuffled learned,0.0,0.0,0.0,0.8333333333333334
+strict,symbolic,Fixed mixture,12.5,-12.5,37.5,0.8333333333333334
+strict,symbolic,Low confidence,8.333333333333332,-16.666666666666664,29.166666666666668,0.8333333333333334
+strict,symbolic,SC-5,-4.166666666666666,-25.0,12.5,0.8333333333333334
+fallback,original,Shuffled learned,0.0,0.0,0.0,0.75
+fallback,original,Fixed mixture,16.666666666666664,-16.666666666666664,50.0,0.75
+fallback,original,Low confidence,8.333333333333332,-16.666666666666664,33.33333333333333,0.75
+fallback,original,SC-5,0.0,-25.0,25.0,0.75
+fallback,symbolic,Shuffled learned,0.0,0.0,0.0,0.8333333333333334
+fallback,symbolic,Fixed mixture,12.5,-16.666666666666664,37.5,0.8333333333333334
+fallback,symbolic,Low confidence,8.333333333333332,-16.666666666666664,29.166666666666668,0.8333333333333334
+fallback,symbolic,SC-5,-4.166666666666666,-25.0,12.5,0.8333333333333334

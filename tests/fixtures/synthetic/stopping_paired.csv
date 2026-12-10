@@ -1,0 +1,41 @@
+parser,split,comparison,metric,sequential_minus_baseline,low_95,high_95
+strict,original,Accept,accuracy_pp,0.0,0.0,0.0
+strict,original,Accept,tokens,0.0,0.0,0.0
+strict,original,SC-3,accuracy_pp,-8.333333333333334,-33.333333333333336,16.666666666666668
+strict,original,SC-3,tokens,-221.25,-237.91666666666666,-202.91458333333333
+strict,original,SC-5,accuracy_pp,0.0,-25.0,25.0
+strict,original,SC-5,tokens,-423.75,-449.3354166666667,-400.6666666666667
+strict,original,Agreement stop,accuracy_pp,0.0,-25.0,25.0
+strict,original,Agreement stop,tokens,-300.9166666666667,-366.6729166666667,-241.5
+strict,original,One-shot ridge (SC only),accuracy_pp,0.0,0.0,0.0
+strict,original,One-shot ridge (SC only),tokens,0.0,0.0,0.0
+strict,symbolic,Accept,accuracy_pp,0.0,0.0,0.0
+strict,symbolic,Accept,tokens,0.0,0.0,0.0
+strict,symbolic,SC-3,accuracy_pp,-4.166666666666667,-25.0,12.5
+strict,symbolic,SC-3,tokens,-208.125,-217.00104166666668,-198.04166666666666
+strict,symbolic,SC-5,accuracy_pp,-4.166666666666667,-25.0,12.5
+strict,symbolic,SC-5,tokens,-416.2916666666667,-428.87604166666665,-406.5
+strict,symbolic,Agreement stop,accuracy_pp,-4.166666666666667,-25.0,8.333333333333334
+strict,symbolic,Agreement stop,tokens,-324.2083333333333,-372.12708333333336,-270.95104166666664
+strict,symbolic,One-shot ridge (SC only),accuracy_pp,0.0,0.0,0.0
+strict,symbolic,One-shot ridge (SC only),tokens,0.0,0.0,0.0
+fallback,original,Accept,accuracy_pp,0.0,0.0,0.0
+fallback,original,Accept,tokens,0.0,0.0,0.0
+fallback,original,SC-3,accuracy_pp,-8.333333333333334,-33.333333333333336,16.666666666666668
+fallback,original,SC-3,tokens,-221.25,-238.58541666666667,-202.49791666666667
+fallback,original,SC-5,accuracy_pp,0.0,-25.0,25.0
+fallback,original,SC-5,tokens,-423.75,-448.66875000000005,-400.1645833333333
+fallback,original,Agreement stop,accuracy_pp,0.0,-25.0,25.0
+fallback,original,Agreement stop,tokens,-300.9166666666667,-368.675,-241.24791666666667
+fallback,original,One-shot ridge (SC only),accuracy_pp,0.0,0.0,0.0
+fallback,original,One-shot ridge (SC only),tokens,0.0,0.0,0.0
+fallback,symbolic,Accept,accuracy_pp,0.0,0.0,0.0
+fallback,symbolic,Accept,tokens,0.0,0.0,0.0
+fallback,symbolic,SC-3,accuracy_pp,-4.166666666666667,-25.0,12.5
+fallback,symbolic,SC-3,tokens,-208.125,-217.12604166666668,-198.29166666666666
+fallback,symbolic,SC-5,accuracy_pp,-4.166666666666667,-25.0,12.5
+fallback,symbolic,SC-5,tokens,-416.2916666666667,-427.87708333333336,-406.3333333333333
+fallback,symbolic,Agreement stop,accuracy_pp,-4.166666666666667,-25.0,12.5
+fallback,symbolic,Agreement stop,tokens,-324.2083333333333,-373.54270833333334,-272.6645833333333
+fallback,symbolic,One-shot ridge (SC only),accuracy_pp,0.0,0.0,0.0
+fallback,symbolic,One-shot ridge (SC only),tokens,0.0,0.0,0.0
